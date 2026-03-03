@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cafe Finder</title>
+  <link rel="stylesheet" href="styles.css" />
+
+  <!-- HammerJS for swipe gestures -->
+  <script src="https://cdn.jsdelivr.net/npm/hammerjs@2.0.8/hammer.min.js"></script>
+
+  <!-- Google Maps JS API (Places library) -->
+  <script
+    src="https://maps.googleapis.com/maps/api/js?key=AIzaSyB9tADbUE9DZa7eQZa9wGPOTIIT58ouQr8&libraries=places"
+    defer
+  ></script>
+</head>
+
+<body>
+  <header class="topbar">
+    <h1><b>Knights Cafe ☕</b></h1>
+    <div class="buttons">
+      <button id="findBtn">Find Cafes</button>
+      <button id="savedBtn">Show Saved</button>
+      <button id="clearBtn">Clear Saved</button>
+    </div>
+  </header>
+
+  <main>
+    <div class="cards"></div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
